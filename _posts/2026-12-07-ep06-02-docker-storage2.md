@@ -7,11 +7,11 @@ description: "Docker Named Volume을 생성하고 Nginx 컨테이너를 삭제·
 ---
 
 ## 일주일 공백
-장염 땜에 죽다가 겨우 살아났다.. 회사도 이틀 안나갔
+관자 잘못먹고 바이러스성 장염 걸려서 일주일 누워있다가 옴,, 죽을뻔했음
 
-## 컨테이너는 사라져도 데이터는 남아야 함
+## Prologue: 컨테이너는 사라져도 데이터는 남아야 함
 
-지난 [EP.06.1]({{ '/posts/docker-storage-writable-layer-bind-mount/' | relative_url }})에서는 **Writable Layer**와 **Bind Mount**를 공부했음.
+지난 **EP.06.1**에서는 **Writable Layer**와 **Bind Mount**를 공부했음.
 
 - 컨테이너를 `stop` 후 `start`하면 Writable Layer에 생성한 파일은 그대로 유지됨.
 - `docker rm`으로 컨테이너를 삭제하면 Writable Layer도 함께 사라짐.
